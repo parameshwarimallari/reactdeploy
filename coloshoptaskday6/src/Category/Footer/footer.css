@@ -1,0 +1,8 @@
+.main4{
+    display: flex;
+    width: 90%;
+    padding: 5rem;
+    background-color: #e3dfd9;
+    justify-content: space-between;
+   font-size: large;
+}

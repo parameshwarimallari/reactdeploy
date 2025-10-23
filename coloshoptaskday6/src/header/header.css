@@ -1,0 +1,42 @@
+body{
+    width: 100%;
+   
+}
+.main{
+    width: 100%;
+    position: fixed;
+    top: 0px;
+    margin: 0px;
+    padding: 0px;
+}
+.navbar{
+    width: 100%;
+    display: flex;
+    font-size: 1rem;
+    font-weight: 1px;
+    justify-content:space-between;
+    background-color: rgb(18, 18, 18);
+    gap: 5rem;
+    padding: 0.3rem;
+    color: rgb(142, 131, 131);
+    
+} 
+.con1{
+    display: flex;
+    gap: 1.2rem;
+}
+.nav-bar{
+    width: 100%;
+    /* background-color: aqua; */
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.con3{
+    width: 100%;
+    display: flex;
+    padding: 0.4rem;
+    gap: 1rem;
+    justify-content: end;
+}

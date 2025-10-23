@@ -1,0 +1,10 @@
+.main3{
+    width: 100%;
+    display: flex;
+    gap: 1rem;
+
+}
+.main3 p{
+    font-size: 2rem;
+    padding: 0;
+}

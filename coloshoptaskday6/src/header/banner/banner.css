@@ -1,0 +1,18 @@
+
+.main .con5 img{
+    width: auto;
+   z-index: -1;
+   /* width: 100%; */
+   position: relative;
+    
+}
+.main .con5{
+    width: auto;
+     z-index: -1;
+    position: relative;
+}
+.con4{
+    position: absolute;
+    top: 20rem;
+    padding-left: 12rem;
+}
